@@ -1,0 +1,21 @@
+@use '../utils/variables';
+@use '../utils/mixins';
+
+.primary-btn {
+    @include mixins.button(
+        variables.$primary-button-bg,
+        variables.$primary-button-bg-hover,
+        variables.$primary-button-color,
+        variables.$primary-button-color-hover
+    );
+}
+
+.secondary-btn {
+    @include mixins.button(
+        variables.$secondary-button-bg,
+        variables.$secondary-button-bg-hover,
+        variables.$secondary-button-color,
+        variables.$secondary-button-color-hover,
+        2px solid variables.$secondary-button-border
+    );
+}

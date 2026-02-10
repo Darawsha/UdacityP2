@@ -1,0 +1,160 @@
+@use '../utils/variables';
+@use '../utils/mixins';
+
+.banner {
+    position: relative;
+    z-index: 0;
+    display: grid;
+    grid-template-areas: "stack";
+    min-height: 100vh;
+    overflow: hidden;
+    
+    > * {
+        grid-area: stack;
+    }
+    
+    &__image {
+        z-index: 1;
+        width: 100%;
+        object-fit: cover;
+        min-height: 100%;
+        filter: brightness(0.3);
+        
+        @media (prefers-reduced-motion: no-preference) {
+            animation: parallax-banner linear;
+            animation-timeline: scroll();
+        }
+    }
+    
+    &__content {
+        z-index: 50;
+        width: auto;
+        max-width: 700px;
+        align-self: center;
+        justify-self: center;
+        padding: 3rem 2rem;
+        @include mixins.backdrop-blur(15px);
+        border-radius: 16px;
+        margin: 0 2rem;
+        background: rgba(15, 15, 15, 0.7);
+        border: 1px solid rgba(139, 92, 246, 0.2);
+        text-align: center;
+        position: relative;
+        
+        @include mixins.mediaQuery('md') {
+            padding: 4rem 5rem;
+        }
+        
+        h1 {
+            margin-bottom: 0.5rem;
+            
+            @media (prefers-reduced-motion: no-preference) {
+                animation: fadeInUp 0.8s ease-out forwards;
+            }
+        }
+        
+        p {
+            color: variables.$text-muted;
+            margin: 0;
+            
+            @media (prefers-reduced-motion: no-preference) {
+                animation: fadeInUp 0.8s ease-out 0.2s forwards;
+                opacity: 0;
+            }
+        }
+    }
+    
+    &__subtitle {
+        font-size: 1.8rem !important;
+        color: variables.$primary-color !important;
+        margin-bottom: 1.5rem !important;
+        @include mixins.font(inter-medium);
+        
+        @include mixins.mediaQuery('md') {
+            font-size: 2rem !important;
+        }
+    }
+    
+    &__sphere {
+        align-self: center;
+        justify-self: center;
+        position: relative;
+        z-index: 40;
+        background: rgba(139, 92, 246, 0.15);
+        border: 2px solid rgba(139, 92, 246, 0.4);
+        border-radius: 50%;
+        filter: blur(0.5px);
+        
+        @media (prefers-reduced-motion: no-preference) {
+            animation: parallax-banner linear;
+            animation-timeline: scroll();
+        }
+        
+        &.sphere--one {
+            --speed: -8;
+            top: -20%;
+            left: -10rem;
+            width: 6rem;
+            height: 6rem;
+            
+            @include mixins.mediaQuery('md') {
+                left: -25rem;
+                width: 10rem;
+                height: 10rem;
+            }
+            
+            @include mixins.mediaQuery('lg') {
+                left: -35rem;
+            }
+        }
+        
+        &.sphere--two {
+            --speed: -15;
+            top: -10%;
+            left: 12rem;
+            width: 8rem;
+            height: 8rem;
+            
+            @include mixins.mediaQuery('md') {
+                left: 25rem;
+                width: 12rem;
+                height: 12rem;
+            }
+            
+            @include mixins.mediaQuery('lg') {
+                left: 38rem;
+            }
+        }
+        
+        &.sphere--three {
+            --speed: -5;
+            top: 30%;
+            left: -5rem;
+            width: 4rem;
+            height: 4rem;
+            
+            @include mixins.mediaQuery('md') {
+                left: -15rem;
+                width: 6rem;
+                height: 6rem;
+            }
+        }
+    }
+}
+
+@keyframes parallax-banner {
+    to {
+        transform: translateY(calc(var(--speed, -10) * 15px));
+    }
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

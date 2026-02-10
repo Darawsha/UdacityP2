@@ -1,0 +1,59 @@
+@use '../base/colors';
+@use '../base/mixins';
+header{
+    background-color: colors.$header-bg-color;
+    width:100%;
+    position: fixed;
+    z-index:10;
+    box-shadow: 0 2px 10px rgba(0,0,0,.4);
+    @media (prefers-reduced-motion: no-preference) {
+        @include mixins.mediaQuery('md'){
+            animation-name: minimize-header;
+            animation-timeline: scroll();
+            animation-range-start: 0px;
+            animation-range-end: 200px;
+            transition: .15s ease-in-out;
+            animation-timing-function : linear;
+        }
+        
+    }
+    .container{
+        padding: 2rem;
+        position: relative;
+    }
+    img{
+        margin-right:auto;
+    }
+    .header__logo{
+        margin-right:auto;
+    }
+    .header-nav{
+        align-self: center;
+        &__menu-items{
+            display: flex;
+            list-style-type: none;
+            margin:0;
+            padding:0;
+            
+        }
+        &__menu-item{
+            display: none;
+            @include mixins.mediaQuery('md'){
+                display:block;
+            } 
+           
+        }
+        &__link{
+            padding: 1rem;
+            color: colors.$text-white;
+            @include mixins.mediaQuery('md'){
+                animation-name: minimize-header-links;
+                animation-timeline: scroll();
+                animation-range-start: 0px;
+                animation-range-end: 200px;
+                transition: .15s ease-in-out;
+                animation-timing-function : linear;
+            }
+        }
+    }
+}

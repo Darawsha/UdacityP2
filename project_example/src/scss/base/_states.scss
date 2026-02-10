@@ -1,0 +1,11 @@
+@use './mixins';
+@use './colors';
+.is--mobile{
+    display:block !important;
+    @include mixins.mediaQuery('md'){
+        display: none !important;
+    }
+}
+.label--required{
+    color: colors.$required;
+}

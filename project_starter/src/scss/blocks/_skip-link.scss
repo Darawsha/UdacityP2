@@ -1,0 +1,41 @@
+@use '../utils/variables';
+@use '../utils/mixins';
+
+.skip-main {
+    position: absolute;
+    top: auto;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    z-index: -999;
+    
+    &:focus, &:active {
+        color: variables.$text-white;
+        background-color: variables.$bg-dark-secondary;
+        left: 0;
+        top: 0;
+        width: auto;
+        height: auto;
+        overflow: auto;
+        margin: 0;
+        padding: 2rem;
+        border-radius: 8px;
+        border: 2px solid variables.$primary-color;
+        text-align: center;
+        font-size: 1.6rem;
+        z-index: 9999;
+    }
+}
+
+.is--mobile {
+    display: block !important;
+    
+    @include mixins.mediaQuery('md') {
+        display: none !important;
+    }
+}
+
+.label--required {
+    color: variables.$required-color;
+    margin-left: 0.3rem;
+}

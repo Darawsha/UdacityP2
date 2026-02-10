@@ -1,0 +1,83 @@
+@mixin mediaQuery($breakpoint) {
+    @if $breakpoint == 'sm' {
+        @media (max-width: 767px) {
+            @content;
+        }
+    }
+    @else if $breakpoint == 'md' {
+        @media (min-width: 768px) {
+            @content;
+        }
+    }
+    @else if $breakpoint == 'lg' {
+        @media (min-width: 992px) {
+            @content;
+        }
+    }
+    @else if $breakpoint == 'xl' {
+        @media (min-width: 1200px) {
+            @content;
+        }
+    }
+    @else if $breakpoint == 'xxl' {
+        @media (min-width: 1536px) {
+            @content;
+        }
+    }
+}
+
+@mixin button($background-color, $background-color-hover, $text-color, $text-color-hover, $border: none) {
+    background-color: $background-color;
+    color: $text-color;
+    border: $border;
+    transition: all ease 0.3s;
+    padding: 1.4rem 2.8rem;
+    text-decoration: none;
+    border-radius: 8px;
+    text-align: center;
+    cursor: pointer;
+    font-weight: 500;
+    display: inline-block;
+    
+    &:hover, &:focus, &:focus-visible {
+        background-color: $background-color-hover;
+        color: $text-color-hover;
+        text-decoration: none;
+        transform: translateY(-2px);
+        box-shadow: 0 4px 15px rgba(139, 92, 246, 0.3);
+    }
+}
+
+@mixin font($font-name) {
+    @if $font-name == 'inter-regular' {
+        font-family: "Inter", system-ui, sans-serif;
+        font-weight: 400;
+        font-style: normal;
+    }
+    @else if $font-name == 'inter-medium' {
+        font-family: "Inter", system-ui, sans-serif;
+        font-weight: 500;
+        font-style: normal;
+    }
+    @else if $font-name == 'inter-semibold' {
+        font-family: "Inter", system-ui, sans-serif;
+        font-weight: 600;
+        font-style: normal;
+    }
+    @else if $font-name == 'inter-bold' {
+        font-family: "Inter", system-ui, sans-serif;
+        font-weight: 700;
+        font-style: normal;
+    }
+}
+
+@mixin flex-center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+@mixin backdrop-blur($blur: 10px) {
+    backdrop-filter: blur($blur);
+    -webkit-backdrop-filter: blur($blur);
+}

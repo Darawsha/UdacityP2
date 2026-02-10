@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>Ameed Darawsha - Portfolio</title>
+    <link rel="stylesheet" href="../dist/main.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta charset="UTF-8" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body id="body">
+    <a class="skip-main" href="#main">Skip to main content</a>
+    <header>
+      <div class="container">
+        <a href="#" class="header__logo">
+          <span class="header__logo-text">Ameed Darawsha</span>
+        </a>
+        <nav class="header-nav" aria-label="Main navigation">
+          <ul class="header-nav__menu-items" role="group">
+            <li class="header-nav__menu-item">
+              <a class="header-nav__link" href="#latest-projects">Projects</a>
+            </li>
+            <li class="header-nav__menu-item">
+              <a class="header-nav__link" href="#bio">About</a>
+            </li>
+            <li class="header-nav__menu-item">
+              <a class="header-nav__link" href="#contact-us">Contact</a>
+            </li>
+            <li class="header-nav__menu-item is--mobile">
+              <div class="menu" role="menu">
+                <input type="checkbox" id="menu-toggle" class="menu__toggle" />
+                <label
+                  for="menu-toggle"
+                  class="menu__toggle-label"
+                  role="button"
+                  aria-label="Toggle mobile menu"
+                >
+                  <span class="menu__bar"></span>
+                </label>
+                <nav class="menu__navigation" aria-label="Mobile navigation">
+                  <ul class="menu__menu-item-list" role="group">
+                    <li class="menu__menu-item" role="menuitem">
+                      <a class="menu__menu-link" href="#latest-projects"
+                        >Projects</a
+                      >
+                    </li>
+                    <li class="menu__menu-item" role="menuitem">
+                      <a class="menu__menu-link" href="#bio">About</a>
+                    </li>
+                    <li class="menu__menu-item" role="menuitem">
+                      <a class="menu__menu-link" href="#contact-us">Contact</a>
+                    </li>
+                  </ul>
+                </nav>
+              </div>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <div id="banner" class="banner">
+      <img
+        src="img/banner.jpg"
+        alt=""
+        class="banner__image"
+        aria-hidden="true"
+      />
+      <div class="banner__content">
+        <h1>Hi, I'm Ameed</h1>
+        <p class="banner__subtitle">Computer Engineer</p>
+        <p>
+          I'm passionate about hardware design, VLSI, and verification
+          engineering. I also enjoy backend development and solving algorithmic
+          problems.
+        </p>
+      </div>
+    </div>
+    <main id="main" tabindex="-1">
+      <section id="latest-projects" class="latest-projects">
+        <div class="container">
+          <h2 class="latest-projects__headline">Latest Projects</h2>
+          <div class="project-card">
+            <a
+              class="project-card__link"
+              aria-label="View Project 1 details"
+              href="#"
+            >
+              <img
+                src="img/P1.jpg"
+                alt="Project 1 screenshot"
+                class="project-card__image"
+              />
+              <div class="project-card__content">
+                <h3 class="project-card__title">Hardware Design Project</h3>
+                <p class="project-card__description">
+                  A VLSI design project focusing on digital circuits and
+                  verification methodologies.
+                </p>
+              </div>
+            </a>
+          </div>
+          <div class="project-card">
+            <a
+              class="project-card__link"
+              aria-label="View Project 2 details"
+              href="#"
+            >
+              <img
+                src="img/P2.jpg"
+                alt="Project 2 screenshot"
+                class="project-card__image"
+              />
+              <div class="project-card__content">
+                <h3 class="project-card__title">Backend Development</h3>
+                <p class="project-card__description">
+                  A scalable backend system built with modern technologies and
+                  best practices.
+                </p>
+              </div>
+            </a>
+          </div>
+          <div class="project-card">
+            <a
+              class="project-card__link"
+              aria-label="View Project 3 details"
+              href="#"
+            >
+              <img
+                src="img/P3.jpg"
+                alt="Project 3 screenshot"
+                class="project-card__image"
+              />
+              <div class="project-card__content">
+                <h3 class="project-card__title">Algorithm Solutions</h3>
+                <p class="project-card__description">
+                  Competitive programming solutions and algorithmic
+                  problem-solving projects.
+                </p>
+              </div>
+            </a>
+          </div>
+          <div class="latest-projects__btn-container">
+            <a class="primary-btn" href="#">See All Projects</a>
+          </div>
+        </div>
+      </section>
+      <section id="bio">
+        <div class="container">
+          <div class="bio">
+            <div class="bio__image-container">
+              <img
+                src="img/headshot.jpg"
+                class="bio__image"
+                width="650"
+                height="650"
+                alt="Ameed Darawsha profile photo"
+              />
+            </div>
+            <div class="bio__content">
+              <h2 class="bio__headline">About Me</h2>
+              <p class="bio__description">
+                Hi, I'm Ameed Darawsha, a Computer Engineer passionate about
+                hardware design, VLSI, and verification engineering. I enjoy
+                exploring the intersection of hardware and software, from
+                digital circuit design to backend development. When I'm not
+                working on engineering projects, you'll find me solving
+                algorithmic problems on Codeforces.
+              </p>
+              <div class="bio__content__ctas">
+                <a
+                  class="primary-btn"
+                  href="https://ameed.me/assets/files/AmeedDarawshaCV.pdf"
+                  target="_blank"
+                  rel="noopener"
+                  >Download CV</a
+                >
+                <a
+                  class="secondary-btn"
+                  href="https://ameed.me/pages/blog.html"
+                  target="_blank"
+                  rel="noopener"
+                  >Read the Blog</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="contact-us" class="contact-us">
+        <div class="container">
+          <h2 class="contact-us__headline">Contact Me</h2>
+          <p class="contact-us__description">
+            If you'd like to discuss a project, opportunity, or just want to
+            connect, feel free to reach out!
+          </p>
+          <form
+            action="submit"
+            method="post"
+            class="contact-us__form-container"
+          >
+            <label for="name" class="contact-us__label"
+              >Name<span class="label--required">*</span></label
+            >
+            <input
+              class="contact-us__input"
+              type="text"
+              id="name"
+              name="name"
+              required
+            />
+            <label for="email" class="contact-us__label"
+              >Email<span class="label--required">*</span></label
+            >
+            <input
+              class="contact-us__input"
+              type="email"
+              id="email"
+              name="email"
+              required
+            />
+            <label for="phone" class="contact-us__label">Phone Number</label>
+            <input
+              class="contact-us__input"
+              type="tel"
+              id="phone"
+              name="phone"
+            />
+            <label for="subject" class="contact-us__label"
+              >Subject<span class="label--required">*</span></label
+            >
+            <input
+              class="contact-us__input"
+              type="text"
+              id="subject"
+              name="subject"
+              required
+            />
+            <label for="message" class="contact-us__label"
+              >Message<span class="label--required">*</span></label
+            >
+            <textarea
+              id="message"
+              class="contact-us__text-area"
+              name="message"
+              aria-describedby="message-description"
+              required
+            ></textarea>
+            <p id="message-description" class="contact-us__message-description">
+              Max message is 250 words
+            </p>
+            <button type="submit" class="primary-btn contact-us__submit-btn">
+              Send Message
+            </button>
+          </form>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <ul class="footer__content">
+        <li class="footer__content-item">&copy; Ameed Darawsha 2025</li>
+      </ul>
+    </footer>
+  </body>
+</html>

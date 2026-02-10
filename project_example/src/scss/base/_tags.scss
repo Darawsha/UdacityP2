@@ -1,0 +1,144 @@
+@use './colors';
+@use './mixins';
+
+:root{
+    --foreground-rgb: 0, 0, 0;
+  --background-start-rgb: 214, 219, 220;
+  --background-end-rgb: 255, 255, 255;
+}
+*, :before, :after{
+    box-sizing: border-box;
+    border:none;
+}
+html{
+    font-size: 62.5%;
+    color: colors.$text-black;
+    @include mixins.font(lato-regular);
+}
+body{
+    padding:0;
+    margin:0;
+    position: relative;
+}
+
+a{
+    font-size: 1.6rem;
+    color: colors.$link-color;
+    text-decoration: none;
+    &:hover{
+        text-decoration: underline;
+    }
+    
+    @include mixins.mediaQuery('md'){
+        font-size: 1.8rem;
+    }
+}
+
+p{
+    font-size: 1.6rem;
+    padding:0;
+    margin:1.5rem 0;
+    line-height: 2.4rem;
+    @include mixins.mediaQuery('md'){
+        font-size: 1.8rem;
+        line-height: 2.8rem;
+    }
+}
+
+h1{
+    font-size: 3.6rem;
+    @include mixins.font(lato-bold);
+    @include mixins.mediaQuery('md'){
+        font-size: 4.8rem;
+    }
+}
+
+h2{
+    font-size: 3rem;
+    @include mixins.font(lato-bold);
+    @include mixins.mediaQuery('md'){
+        font-size: 3.6rem;
+    }
+}
+
+h3{
+    font-size: 2.4rem;
+    @include mixins.font(lato-bold);
+    @include mixins.mediaQuery('md'){
+        font-size: 3rem;
+    }
+}
+
+h4{
+    font-size: 2rem;
+    @include mixins.font(lato-bold);
+    @include mixins.mediaQuery('md'){
+        font-size: 2.4rem;
+    }
+}
+
+h5{
+    font-size: 1.8rem;
+    @include mixins.font(lato-bold);
+    @include mixins.mediaQuery('md'){
+        font-size: 2rem;
+    }
+}
+
+h6{
+    font-size: 1.6rem;
+    @include mixins.font(lato-bold);
+    @include mixins.mediaQuery('md'){
+        font-size: 1.8rem;
+    }
+}
+
+main{
+    color: rgb(var(--foreground-rgb));
+    background: linear-gradient(
+      to bottom,
+      transparent,
+      rgb(var(--background-end-rgb))
+    )
+    rgb(var(--background-start-rgb));
+    scroll-snap-type: y mandatory;
+}
+
+ul{
+    list-style-type: disc;
+    margin-left:1.3rem;
+    li{
+        font-size: 1.6rem;
+        @include mixins.mediaQuery('md'){
+            font-size: 1.8rem;
+        }
+    }
+}
+
+input, textarea{
+    background-color: colors.$input-bg-color;
+    border: colors.$input-border;
+    padding:1rem;
+    border-radius:4px;
+    width:100%;
+}
+textarea{
+    height: 10rem;
+    resize: none;
+}
+
+label{
+    width:100%;
+    font-size:1.6rem;
+}
+
+section{
+    padding: 5rem 2rem;
+    scroll-snap-align: start;
+    @include mixins.mediaQuery('md'){
+        padding: 10rem 4rem;
+    }
+    &:nth-child(even){
+        background-color: colors.$bg-white;
+    }
+}

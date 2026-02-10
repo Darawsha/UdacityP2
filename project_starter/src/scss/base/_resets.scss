@@ -1,0 +1,50 @@
+@use '../utils/variables';
+@use '../utils/mixins';
+
+:root {
+    --foreground-rgb: 255, 255, 255;
+    --background-rgb: 15, 15, 15;
+    color-scheme: dark;
+}
+
+*, *:before, *:after {
+    box-sizing: border-box;
+    border: none;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    font-size: 62.5%;
+    scroll-behavior: smooth;
+    color: variables.$text-light;
+    @include mixins.font(inter-regular);
+    
+    @media (prefers-reduced-motion: reduce) {
+        scroll-behavior: auto;
+    }
+}
+
+body {
+    padding: 0;
+    margin: 0;
+    position: relative;
+    background-color: variables.$bg-dark;
+    min-height: 100vh;
+    line-height: 1.6;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+ul, ol {
+    list-style: none;
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+}

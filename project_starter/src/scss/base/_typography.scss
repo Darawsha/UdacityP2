@@ -1,0 +1,93 @@
+@use '../utils/variables';
+@use '../utils/mixins';
+
+a {
+    font-size: 1.6rem;
+    color: variables.$link-color;
+    text-decoration: none;
+    transition: color 0.3s ease;
+    
+    &:hover {
+        color: variables.$primary-color-hover;
+        text-decoration: underline;
+    }
+    
+    @include mixins.mediaQuery('md') {
+        font-size: 1.8rem;
+    }
+}
+
+p {
+    font-size: 1.6rem;
+    padding: 0;
+    margin: 1.5rem 0;
+    line-height: 2.6rem;
+    color: variables.$text-muted;
+    
+    @include mixins.mediaQuery('md') {
+        font-size: 1.8rem;
+        line-height: 2.8rem;
+    }
+}
+
+h1 {
+    font-size: 3.2rem;
+    color: variables.$text-white;
+    margin-bottom: 1rem;
+    @include mixins.font(inter-bold);
+    
+    @include mixins.mediaQuery('md') {
+        font-size: 4.8rem;
+    }
+}
+
+h2 {
+    font-size: 2.8rem;
+    color: variables.$text-white;
+    margin-bottom: 1rem;
+    @include mixins.font(inter-semibold);
+    
+    @include mixins.mediaQuery('md') {
+        font-size: 3.6rem;
+    }
+}
+
+h3 {
+    font-size: 2.2rem;
+    color: variables.$text-white;
+    @include mixins.font(inter-semibold);
+    
+    @include mixins.mediaQuery('md') {
+        font-size: 2.6rem;
+    }
+}
+
+h4 {
+    font-size: 1.8rem;
+    color: variables.$text-white;
+    @include mixins.font(inter-medium);
+    
+    @include mixins.mediaQuery('md') {
+        font-size: 2.2rem;
+    }
+}
+
+h5 {
+    font-size: 1.6rem;
+    color: variables.$text-white;
+    @include mixins.font(inter-medium);
+    
+    @include mixins.mediaQuery('md') {
+        font-size: 1.8rem;
+    }
+}
+
+h6 {
+    font-size: 1.4rem;
+    color: variables.$text-white;
+    @include mixins.font(inter-medium);
+    
+    @include mixins.mediaQuery('md') {
+        font-size: 1.6rem;
+    }
+}

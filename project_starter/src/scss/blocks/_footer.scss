@@ -1,0 +1,26 @@
+@use '../utils/variables';
+@use '../utils/mixins';
+
+.footer {
+    background-color: variables.$footer-bg-color;
+    display: flex;
+    justify-content: center;
+    padding: 3rem 2rem;
+    color: variables.$text-muted;
+    border-top: 1px solid variables.$project-card-border-color;
+    
+    &__content {
+        margin: 0;
+        list-style-type: none;
+        padding: 0;
+    }
+    
+    &__content-item {
+        text-align: center;
+        font-size: 1.4rem;
+        
+        @include mixins.mediaQuery('md') {
+            font-size: 1.6rem;
+        }
+    }
+}

@@ -1,0 +1,44 @@
+@use '../base/mixins';
+.contact-us{
+    display: flex;
+    .container{
+        max-width:800px;
+        flex-wrap: wrap;
+    }
+    &__headline{
+        width:100%;
+        text-align: center;
+    }
+    &__description{
+        text-align: center;
+        width:100%;
+        margin-bottom:4rem;
+    }
+    &__form-container{
+        display: flex;
+        flex-direction: column;
+        width:100%;
+        
+    }
+    &__input{
+        width:100%;
+        margin-bottom:1.5rem;
+    }
+    &__label{
+        margin-bottom:.5rem;
+    }
+    &__submit-btn{
+        margin-top:4rem;
+        max-width:20rem;
+        font-size:1.8rem;
+        font-size:1.6rem;
+        @include mixins.mediaQuery('md'){
+            font-size:1.8rem;
+        }
+    }
+    &__message-description{
+        margin:0;
+        text-align: left;
+        margin-top:1rem;
+    }
+}

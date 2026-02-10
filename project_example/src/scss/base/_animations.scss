@@ -1,0 +1,39 @@
+@use './colors';
+
+@keyframes bio-image{
+    to{
+        transform: translateX(0);
+        opacity: 1;
+      }
+}
+@keyframes bio-content{
+    to{
+        transform: translateX(0);
+        opacity: 1;
+      }
+}
+@keyframes minimize-header{
+    0%{
+        background: transparent;
+        padding: 1rem 0;
+        box-shadow: none;
+    }
+    100%{
+        background: colors.$header-bg-color;
+        padding: 0;
+        box-shadow: 0 2px 10px rgba(0,0,0,.4);
+    }
+}
+@keyframes minimize-header-links{
+    0%{
+       color: colors.$text-black;
+    }
+    100%{
+        color: colors.$text-white;
+    }
+}
+@keyframes parallax-banner {
+    to {
+      transform: translateY(calc(var(---speed) * 20rem));
+    }
+}

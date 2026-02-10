@@ -1,0 +1,15 @@
+{
+  "name": "ameed-portfolio",
+  "version": "1.0.0",
+  "description": "Ameed Darawsha's Portfolio Homepage",
+  "scripts": {
+    "sass": "sass src/scss/main.scss dist/main.css",
+    "sass:watch": "sass src/scss/main.scss dist/main.css --watch",
+    "build": "sass src/scss/main.scss dist/main.css --style=compressed"
+  },
+  "devDependencies": {
+    "sass": "^1.71.0"
+  },
+  "author": "Ameed Darawsha",
+  "license": "MIT"
+}
